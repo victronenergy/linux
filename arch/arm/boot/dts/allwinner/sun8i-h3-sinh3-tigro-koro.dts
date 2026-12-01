@@ -9,10 +9,15 @@
 #include <dt-bindings/input/input.h>
 
 / {
-	model = "Tigro GX";
-	compatible = "victronenergy,tigro-gx",
+	model = "Koro GX";
+	/*
+	 * NOTE: tigro is the PCB, Koro GX the product. It is added last,
+	 * so board-compat <N> remains the same.
+	 */
+	compatible = "victronenergy,koro-gx",
 		     "sinlinx,sinh3-core",
-		     "allwinner,sun8i-h3";
+		     "allwinner,sun8i-h3",
+		     "victronenergy,tigro";
 
 	aliases {
 		ethernet0 = &emac;
